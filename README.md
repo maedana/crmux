@@ -22,6 +22,9 @@ crmux is in **maintenance mode**. I've since moved to
 [herdr-agents-preview](https://github.com/maedana/herdr-agents-preview) covers
 the multi-session preview crmux was built for — so I no longer use crmux day to
 day. If you're looking for something actively developed, start there.
+If you use the Herdr desktop app (herdr-app),
+[herdr-layout-crmux](https://github.com/maedana/herdr-layout-crmux) brings the
+crmux layout and keys (card list, live previews, Normal/Insert modes) to it.
 
 - Obvious bugs will still get fixed
 - No new features are planned
